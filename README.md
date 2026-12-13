@@ -21,11 +21,11 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # Real model calls (Gemini API key required):
 export GEMINI_API_KEY="..."        # your own key; never commit it
-.venv/bin/python agent.py compare --pairs 3 --out comparison.json
+.venv/bin/python agent.py compare --pairs 3 --out comparison-local.json
 
 # Send traces to Sentry:
 export SENTRY_DSN="..."            # your Sentry project DSN
-.venv/bin/python agent.py compare --sentry --pairs 3 --out comparison.json
+.venv/bin/python agent.py compare --sentry --pairs 3 --out comparison-sentry.json
 ```
 
 Environment variables: `GEMINI_API_KEY` (model calls), `SENTRY_DSN`
