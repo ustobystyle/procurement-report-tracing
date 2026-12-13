@@ -1,0 +1,2 @@
+# Only needed for --sentry and the optional in-memory envelope test.
+sentry-sdk==2.78.0

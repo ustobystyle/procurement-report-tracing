@@ -1,0 +1,448 @@
+{
+  "notice": "Planted synthetic comparison. Not production or proof of Sentry ingestion.",
+  "status": "SENTRY_REQUESTED_VERIFY_IN_UI",
+  "completed_utc": "2026-12-13T10:02:27.109485+00:00",
+  "csv_sha256": "44ff0a48fdab0c005cdcd02da394c2e93d11253bcd62b1c2245b50720b6954a3",
+  "rows": 25000,
+  "reports_equal": true,
+  "summary": {
+    "before": {
+      "n": 3,
+      "median_csv_reads": 3,
+      "median_snapshot_hits": 0,
+      "median_csv_parse_ms": 117.608,
+      "median_tools_ms": 137.543,
+      "median_wall_ms": 1401.978
+    },
+    "after": {
+      "n": 3,
+      "median_csv_reads": 1,
+      "median_snapshot_hits": 2,
+      "median_csv_parse_ms": 33.795,
+      "median_tools_ms": 47.641,
+      "median_wall_ms": 1392.564
+    }
+  },
+  "runs": [
+    {
+      "mode": "before",
+      "run_id": "b8662c1e2f324012bc29da8bb7643e64",
+      "trace_id": "5d414071bee546b092b61160ab0a8767",
+      "csv_reads": 3,
+      "snapshot_hits": 0,
+      "csv_parse_ms": 121.088,
+      "tools_ms": 142.775,
+      "wall_ms": 1084.387,
+      "model": {
+        "name": "gemini-3.5-flash-lite",
+        "usage": {
+          "input_tokens": 340,
+          "output_tokens": 28,
+          "total_tokens": 368
+        },
+        "latency_ms": 941.079,
+        "recommendation": {
+          "priority": "over_limit",
+          "next_step": "verify spending limits against policy thresholds"
+        }
+      },
+      "review": {
+        "queue": "over_limit",
+        "check": "Check the agreed ceiling and signed amendments for each PO.",
+        "sample_ids": [
+          "PO-000017",
+          "PO-000034",
+          "PO-000051"
+        ],
+        "remaining_count": 1467
+      },
+      "report_sha256": "16df96052a2770647105126619b81acccec3512d130f0170adae7190f488c74d",
+      "report": {
+        "control": {
+          "rows": 25000,
+          "total_cents": 1149877500
+        },
+        "category_cents": {
+          "cleaning": 229872500,
+          "freight": 230057500,
+          "maintenance": 229952500,
+          "packing": 230127500,
+          "stationery": 229867500
+        },
+        "exceptions": {
+          "unique_flagged": 2493,
+          "queues": {
+            "over_limit": {
+              "count": 1470,
+              "order_value_cents": 68208255,
+              "sample_ids": [
+                "PO-000017",
+                "PO-000034",
+                "PO-000051"
+              ]
+            },
+            "missing_approval": {
+              "count": 1086,
+              "order_value_cents": 49681017,
+              "sample_ids": [
+                "PO-000023",
+                "PO-000046",
+                "PO-000069"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "mode": "after",
+      "run_id": "b5a24b63287c484eb46f2104153fda84",
+      "trace_id": "8df9f0c69ed94d8cbbfbafe921887802",
+      "csv_reads": 1,
+      "snapshot_hits": 2,
+      "csv_parse_ms": 51.947,
+      "tools_ms": 70.986,
+      "wall_ms": 1281.876,
+      "model": {
+        "name": "gemini-3.5-flash-lite",
+        "usage": {
+          "input_tokens": 340,
+          "output_tokens": 28,
+          "total_tokens": 368
+        },
+        "latency_ms": 1210.418,
+        "recommendation": {
+          "priority": "over_limit",
+          "next_step": "verify spending limits against policy thresholds"
+        }
+      },
+      "review": {
+        "queue": "over_limit",
+        "check": "Check the agreed ceiling and signed amendments for each PO.",
+        "sample_ids": [
+          "PO-000017",
+          "PO-000034",
+          "PO-000051"
+        ],
+        "remaining_count": 1467
+      },
+      "report_sha256": "16df96052a2770647105126619b81acccec3512d130f0170adae7190f488c74d",
+      "report": {
+        "control": {
+          "rows": 25000,
+          "total_cents": 1149877500
+        },
+        "category_cents": {
+          "cleaning": 229872500,
+          "freight": 230057500,
+          "maintenance": 229952500,
+          "packing": 230127500,
+          "stationery": 229867500
+        },
+        "exceptions": {
+          "unique_flagged": 2493,
+          "queues": {
+            "over_limit": {
+              "count": 1470,
+              "order_value_cents": 68208255,
+              "sample_ids": [
+                "PO-000017",
+                "PO-000034",
+                "PO-000051"
+              ]
+            },
+            "missing_approval": {
+              "count": 1086,
+              "order_value_cents": 49681017,
+              "sample_ids": [
+                "PO-000023",
+                "PO-000046",
+                "PO-000069"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "mode": "after",
+      "run_id": "8ef30f29bb5847a9ae03d1f96328d0a6",
+      "trace_id": "348d9011cbe84cf8b4c815e373e80eae",
+      "csv_reads": 1,
+      "snapshot_hits": 2,
+      "csv_parse_ms": 33.795,
+      "tools_ms": 47.641,
+      "wall_ms": 1392.564,
+      "model": {
+        "name": "gemini-3.5-flash-lite",
+        "usage": {
+          "input_tokens": 340,
+          "output_tokens": 28,
+          "total_tokens": 368
+        },
+        "latency_ms": 1344.433,
+        "recommendation": {
+          "priority": "over_limit",
+          "next_step": "verify authorization limits for flagged orders"
+        }
+      },
+      "review": {
+        "queue": "over_limit",
+        "check": "Check the agreed ceiling and signed amendments for each PO.",
+        "sample_ids": [
+          "PO-000017",
+          "PO-000034",
+          "PO-000051"
+        ],
+        "remaining_count": 1467
+      },
+      "report_sha256": "16df96052a2770647105126619b81acccec3512d130f0170adae7190f488c74d",
+      "report": {
+        "control": {
+          "rows": 25000,
+          "total_cents": 1149877500
+        },
+        "category_cents": {
+          "cleaning": 229872500,
+          "freight": 230057500,
+          "maintenance": 229952500,
+          "packing": 230127500,
+          "stationery": 229867500
+        },
+        "exceptions": {
+          "unique_flagged": 2493,
+          "queues": {
+            "over_limit": {
+              "count": 1470,
+              "order_value_cents": 68208255,
+              "sample_ids": [
+                "PO-000017",
+                "PO-000034",
+                "PO-000051"
+              ]
+            },
+            "missing_approval": {
+              "count": 1086,
+              "order_value_cents": 49681017,
+              "sample_ids": [
+                "PO-000023",
+                "PO-000046",
+                "PO-000069"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "mode": "before",
+      "run_id": "3916f4afb6a045398ae0dc145affd8b4",
+      "trace_id": "1e189404a91140a49b785ec0adaabc34",
+      "csv_reads": 3,
+      "snapshot_hits": 0,
+      "csv_parse_ms": 113.87,
+      "tools_ms": 133.244,
+      "wall_ms": 1401.978,
+      "model": {
+        "name": "gemini-3.5-flash-lite",
+        "usage": {
+          "input_tokens": 340,
+          "output_tokens": 29,
+          "total_tokens": 369
+        },
+        "latency_ms": 1268.263,
+        "recommendation": {
+          "priority": "over_limit",
+          "next_step": "verify the threshold limits against department budgets"
+        }
+      },
+      "review": {
+        "queue": "over_limit",
+        "check": "Check the agreed ceiling and signed amendments for each PO.",
+        "sample_ids": [
+          "PO-000017",
+          "PO-000034",
+          "PO-000051"
+        ],
+        "remaining_count": 1467
+      },
+      "report_sha256": "16df96052a2770647105126619b81acccec3512d130f0170adae7190f488c74d",
+      "report": {
+        "control": {
+          "rows": 25000,
+          "total_cents": 1149877500
+        },
+        "category_cents": {
+          "cleaning": 229872500,
+          "freight": 230057500,
+          "maintenance": 229952500,
+          "packing": 230127500,
+          "stationery": 229867500
+        },
+        "exceptions": {
+          "unique_flagged": 2493,
+          "queues": {
+            "over_limit": {
+              "count": 1470,
+              "order_value_cents": 68208255,
+              "sample_ids": [
+                "PO-000017",
+                "PO-000034",
+                "PO-000051"
+              ]
+            },
+            "missing_approval": {
+              "count": 1086,
+              "order_value_cents": 49681017,
+              "sample_ids": [
+                "PO-000023",
+                "PO-000046",
+                "PO-000069"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "mode": "before",
+      "run_id": "a8555a649d054a3ab3335f2e8018ac50",
+      "trace_id": "9abd71c3223749a3a37c411adcb2ae70",
+      "csv_reads": 3,
+      "snapshot_hits": 0,
+      "csv_parse_ms": 117.608,
+      "tools_ms": 137.543,
+      "wall_ms": 1405.566,
+      "model": {
+        "name": "gemini-3.5-flash-lite",
+        "usage": {
+          "input_tokens": 340,
+          "output_tokens": 32,
+          "total_tokens": 372
+        },
+        "latency_ms": 1267.517,
+        "recommendation": {
+          "priority": "over_limit",
+          "next_step": "Review the highest value sample orders against the budget policy"
+        }
+      },
+      "review": {
+        "queue": "over_limit",
+        "check": "Check the agreed ceiling and signed amendments for each PO.",
+        "sample_ids": [
+          "PO-000017",
+          "PO-000034",
+          "PO-000051"
+        ],
+        "remaining_count": 1467
+      },
+      "report_sha256": "16df96052a2770647105126619b81acccec3512d130f0170adae7190f488c74d",
+      "report": {
+        "control": {
+          "rows": 25000,
+          "total_cents": 1149877500
+        },
+        "category_cents": {
+          "cleaning": 229872500,
+          "freight": 230057500,
+          "maintenance": 229952500,
+          "packing": 230127500,
+          "stationery": 229867500
+        },
+        "exceptions": {
+          "unique_flagged": 2493,
+          "queues": {
+            "over_limit": {
+              "count": 1470,
+              "order_value_cents": 68208255,
+              "sample_ids": [
+                "PO-000017",
+                "PO-000034",
+                "PO-000051"
+              ]
+            },
+            "missing_approval": {
+              "count": 1086,
+              "order_value_cents": 49681017,
+              "sample_ids": [
+                "PO-000023",
+                "PO-000046",
+                "PO-000069"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "mode": "after",
+      "run_id": "f560ed5eb13d493382a15cf2adfcd896",
+      "trace_id": "810a69e9d61740cf8eea5c81b48195b2",
+      "csv_reads": 1,
+      "snapshot_hits": 2,
+      "csv_parse_ms": 33.628,
+      "tools_ms": 47.245,
+      "wall_ms": 1416.757,
+      "model": {
+        "name": "gemini-3.5-flash-lite",
+        "usage": {
+          "input_tokens": 340,
+          "output_tokens": 21,
+          "total_tokens": 361
+        },
+        "latency_ms": 1369.099,
+        "recommendation": {
+          "priority": "over_limit",
+          "next_step": "Verify spending thresholds against policy limits"
+        }
+      },
+      "review": {
+        "queue": "over_limit",
+        "check": "Check the agreed ceiling and signed amendments for each PO.",
+        "sample_ids": [
+          "PO-000017",
+          "PO-000034",
+          "PO-000051"
+        ],
+        "remaining_count": 1467
+      },
+      "report_sha256": "16df96052a2770647105126619b81acccec3512d130f0170adae7190f488c74d",
+      "report": {
+        "control": {
+          "rows": 25000,
+          "total_cents": 1149877500
+        },
+        "category_cents": {
+          "cleaning": 229872500,
+          "freight": 230057500,
+          "maintenance": 229952500,
+          "packing": 230127500,
+          "stationery": 229867500
+        },
+        "exceptions": {
+          "unique_flagged": 2493,
+          "queues": {
+            "over_limit": {
+              "count": 1470,
+              "order_value_cents": 68208255,
+              "sample_ids": [
+                "PO-000017",
+                "PO-000034",
+                "PO-000051"
+              ]
+            },
+            "missing_approval": {
+              "count": 1086,
+              "order_value_cents": 49681017,
+              "sample_ids": [
+                "PO-000023",
+                "PO-000046",
+                "PO-000069"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}
